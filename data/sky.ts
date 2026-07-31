@@ -32,7 +32,6 @@ export const wrappedStats: WrappedStat[] = [
   { id: "nickname", label: "Times I've used your favorite nickname", value: 42 },
   { id: "call", label: "Longest phone call (minutes)", value: 93 },
   { id: "emoji", label: "Most used emoji sent to you", value: 264, suffix: " \u2764\ufe0f" },
-  { id: "drink", label: "Times you ordered your favorite drink", value: 63 },
   { id: "smiled", label: "Times I smiled just thinking of you", value: 9999, suffix: "+" },
   { id: "missed", label: "Times I missed you in one year", value: 365 },
 ];

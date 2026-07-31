@@ -43,14 +43,14 @@ export default function Scrapbook() {
             className="relative flex flex-col items-center bg-white p-3 pb-6 shadow-md"
           >
             <span className="tape -top-3 left-1/2 -translate-x-1/2" />
-            <div className="relative flex h-28 w-full items-center justify-center overflow-hidden bg-gradient-to-br from-blush to-lavender sm:h-32">
-              <Camera size={28} className="pointer-events-none absolute z-0 text-ink/20" />
+            <div className="relative aspect-[3/4] w-full max-w-[220px] overflow-hidden bg-gradient-to-br from-blush to-lavender">
+              <Camera size={28} className="pointer-events-none absolute inset-0 z-0 m-auto text-ink/20" />
               <Image
                 src={p.photo}
                 alt={p.caption}
                 fill
-                sizes="(max-width: 640px) 45vw, 300px"
-                className="relative z-10 object-cover"
+                sizes="(max-width: 640px) 45vw, 220px"
+                className="relative z-10 object-cover object-top"
                 onError={(e) => {
                   // If the photo file isn't there yet, hide it and fall back to the icon behind it.
                   (e.currentTarget as HTMLImageElement).style.display = "none";
